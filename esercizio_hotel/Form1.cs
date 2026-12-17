@@ -35,22 +35,21 @@ namespace esercizio_hotel
         {
             float costo = 0, sconto;
             int giorni;
+
             //Calcolo Stagione
             if (cmb_n1.SelectedIndex == 0)
             {
                 stagione = 0;
             }
-
-
             if (cmb_n1.SelectedIndex == 1)
             {
                 stagione = 5;
             }
-
             if (cmb_n1.SelectedIndex == 2)
             {
                 stagione = 10;
             }
+
             //Calcolo camera
             if (cmb_n2.SelectedIndex == 0)
             {
@@ -84,7 +83,7 @@ namespace esercizio_hotel
             if (giorni > 7)
             {
                 sconto = costo * 0.35f;
-            }else if (giorni >= 3 || giorni <= 7)
+            }else if (giorni >= 3 && giorni <= 7)
             {
                 sconto = costo * 0.25f ;
             }
